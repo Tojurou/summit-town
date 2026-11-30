@@ -4,40 +4,40 @@
 			"structures" : {
 				"mageGuild1" : {
 					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
-					"x" : 542,
-					"y" : 84,
+					"x" : 541,
+					"y" : 67,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
 					"area" : "summit/town-screen/buildings-area/summit_tahoto"
 				},
 				"mageGuild2" : {
 					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
-					"x" : 542,
-					"y" : 84,
+					"x" : 541,
+					"y" : 67,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
 					"area" : "summit/town-screen/buildings-area/summit_tahoto"
 				},
 				"mageGuild3" : {
 					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
-					"x" : 542,
-					"y" : 84,
+					"x" : 541,
+					"y" : 67,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
 					"area" : "summit/town-screen/buildings-area/summit_tahoto"
 				},
 				"mageGuild4" : {
 					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
-					"x" : 542,
-					"y" : 84,
+					"x" : 541,
+					"y" : 67,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
 					"area" : "summit/town-screen/buildings-area/summit_tahoto"
 				},
 				"mageGuild5" : {
 					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
-					"x" : 542,
-					"y" : 84,
+					"x" : 541,
+					"y" : 67,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
 					"area" : "summit/town-screen/buildings-area/summit_tahoto"
@@ -51,66 +51,66 @@
 					"area" : "summit/town-screen/buildings-area/summit_teahouse"
 				},
 				"fort" : {
-					"animation" : "summit/town-screen/buildings/summit_fort.def",
+					"animation" : "summit/town-screen/buildings/summit_mansion_fort.def",
 					"x" : 0,
-					"y" : 253,
+					"y" : 116,
 					"z" : 5,
-					"border" : "summit/town-screen/buildings-border/summit_fort_hl",
-					"area" : "summit/town-screen/buildings-area/summit_fort"
+					"border" : "summit/town-screen/buildings-border/summit_mansion_fort_hl",
+					"area" : "summit/town-screen/buildings-area/summit_mansion_fort"
 				},
 				"citadel" : {
-					"animation" : "summit/town-screen/buildings/summit_citadel.def",
+					"animation" : "summit/town-screen/buildings/summit_mansion_citadel.def",
 					"x" : 0,
-					"y" : 253,
+					"y" : 116,
 					"z" : 5,
-					"border" : "summit/town-screen/buildings-border/summit_citadel_hl",
-					"area" : "summit/town-screen/buildings-area/summit_citadel"
+					"border" : "summit/town-screen/buildings-border/summit_mansion_citadel_hl",
+					"area" : "summit/town-screen/buildings-area/summit_mansion_citadel"
 				},
 				"castle" : {
-					"animation" : "summit/town-screen/buildings/summit_castle.def",
+					"animation" : "summit/town-screen/buildings/summit_mansion_castle.def",
 					"x" : 0,
-					"y" : 253,
+					"y" : 116,
 					"z" : 5,
-					"border" : "summit/town-screen/buildings-border/summit_castle_hl",
-					"area" : "summit/town-screen/buildings-area/summit_castle"
+					"border" : "summit/town-screen/buildings-border/summit_mansion_castle_hl",
+					"area" : "summit/town-screen/buildings-area/summit_mansion_castle"
 				},
 				"villageHall" : {
-					"animation" : "summit/town-screen/buildings/summit_lord_mansion.def",
-					"x" : 26,
-					"y" : 126,
-					"z" : 2,
-					"border" : "summit/town-screen/buildings-border/summit_lord_mansion_hl",
-					"area" : "summit/town-screen/buildings-area/summit_lord_mansion"
+					"animation" : "summit/town-screen/buildings/summit_main_shrine_low.def",
+					"x" : 333,
+					"y" : 80,
+					"z" : -1,
+					"border" : "summit/town-screen/buildings-border/summit_main_shrine_low_hl",
+					"area" : "summit/town-screen/buildings-area/summit_main_shrine_low"
 				},
 				"townHall" : {
-					"animation" : "summit/town-screen/buildings/summit_lord_mansion.def",
-					"x" : 26,
-					"y" : 126,
-					"z" : 2,
-					"border" : "summit/town-screen/buildings-border/summit_lord_mansion_hl",
-					"area" : "summit/town-screen/buildings-area/summit_lord_mansion"
+					"animation" : "summit/town-screen/buildings/summit_main_shrine_low.def",
+					"x" : 333,
+					"y" : 80,
+					"z" : -1,
+					"border" : "summit/town-screen/buildings-border/summit_main_shrine_low_hl",
+					"area" : "summit/town-screen/buildings-area/summit_main_shrine_low"
 				},
 				"cityHall" : {
-					"animation" : "summit/town-screen/buildings/summit_lord_mansion.def",
-					"x" : 26,
-					"y" : 126,
-					"z" : 2,
-					"border" : "summit/town-screen/buildings-border/summit_lord_mansion_hl",
-					"area" : "summit/town-screen/buildings-area/summit_lord_mansion"
+					"animation" : "summit/town-screen/buildings/summit_main_shrine_v2.def",
+					"x" : 333,
+					"y" : 80,
+					"z" : -1,
+					"border" : "summit/town-screen/buildings-border/summit_main_shrine_v2_hl",
+					"area" : "summit/town-screen/buildings-area/summit_main_shrine_v2"
 				},
 				"capitol" : {
-					"animation" : "summit/town-screen/buildings/summit_lord_mansion.def",
-					"x" : 26,
-					"y" : 126,
-					"z" : 2,
-					"border" : "summit/town-screen/buildings-border/summit_lord_mansion_hl",
-					"area" : "summit/town-screen/buildings-area/summit_lord_mansion"
+					"animation" : "summit/town-screen/buildings/summit_main_shrine_v2.def",
+					"x" : 333,
+					"y" : 80,
+					"z" : -1,
+					"border" : "summit/town-screen/buildings-border/summit_main_shrine_v2_hl",
+					"area" : "summit/town-screen/buildings-area/summit_main_shrine_v2"
 				},
 				"marketplace" : {
 					"animation" : "summit/town-screen/buildings/summit_market.def",
-					"x" : 500,
-					"y" : 291,
-					"z" : 2,
+					"x" : 495,
+					"y" : 296,
+					"z" : 4,
 					"border" : "summit/town-screen/buildings-border/summit_market_hl",
 					"area" : "summit/town-screen/buildings-area/summit_market"
 				},
@@ -124,33 +124,33 @@
 				},
 				"blacksmith" : {
 					"animation" : "summit/town-screen/buildings/summit_smithy.def",
-					"x" : 599,
-					"y" : 109,
+					"x" : 616,
+					"y" : 87,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_smithy_hl",
 					"area" : "summit/town-screen/buildings-area/summit_smithy"
 				},
 				"special1" : {
 					"animation" : "summit/town-screen/buildings/summit_sutra_repository.def",
-					"x" : 496,
-					"y" : 122,
-					"z" : 1,
+					"x" : 523,
+					"y" : 85,
+					"z" : -1,
 					"border" : "summit/town-screen/buildings-border/summit_sutra_repository_hl",
 					"area" : "summit/town-screen/buildings-area/summit_sutra_repository"
 				},
 				"horde1" : {
 					"animation" : "summit/town-screen/buildings/summit_shrine_approach_horde.def",
-					"x" : 345,
-					"y" : 206,
-					"z" : 1,
+					"x" : 352,
+					"y" : 210,
+					"z" : 3,
 					"border" : "summit/town-screen/buildings-border/summit_shrine_approach_horde_hl",
 					"area" : "summit/town-screen/buildings-area/summit_shrine_approach_horde",
 					"hidden" : true
 				},
 				"horde1Upgr" : {
 					"animation" : "summit/town-screen/buildings/summit_guardian_torii_horde.def",
-					"x" : 345,
-					"y" : 202,
+					"x" : 336,
+					"y" : 206,
 					"z" : 1,
 					"border" : "summit/town-screen/buildings-border/summit_guardian_torii_horde_hl",
 					"area" : "summit/town-screen/buildings-area/summit_guardian_torii_horde",
@@ -167,24 +167,24 @@
 				},
 				"special3" : {
 					"animation" : "summit/town-screen/buildings/summit_waterfall_trials.def",
-					"x" : 542,
-					"y" : 186,
+					"x" : 545,
+					"y" : 195,
 					"z" : -1,
 					"border" : "summit/town-screen/buildings-border/summit_waterfall_trials_hl",
 					"area" : "summit/town-screen/buildings-area/summit_waterfall_trials"
 				},
 				"grail" : {
 					"animation" : "summit/town-screen/buildings/summit_grail.def",
-					"x" : 364,
+					"x" : 374,
 					"y" : 4,
-					"z" : -1,
+					"z" : -2,
 					"border" : "summit/town-screen/buildings-border/summit_grail_hl",
 					"area" : "summit/town-screen/buildings-area/summit_grail"
 				},
 				"dwellingLvl1" : {
 					"animation" : "summit/town-screen/buildings/summit_shrine_approach.def",
-					"x" : 359,
-					"y" : 206,
+					"x" : 368,
+					"y" : 210,
 					"z" : 1,
 					"border" : "summit/town-screen/buildings-border/summit_shrine_approach_hl",
 					"area" : "summit/town-screen/buildings-area/summit_shrine_approach"
@@ -192,18 +192,18 @@
 				"dwellingLvl2" : {
 					"animation" : "summit/town-screen/buildings/summit_abandoned_temple.def",
 					"x" : 0,
-					"y" : 96,
+					"y" : 72,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_abandoned_temple_hl",
 					"area" : "summit/town-screen/buildings-area/summit_abandoned_temple"
 				},
 				"dwellingLvl3" : {
-					"animation" : "summit/town-screen/buildings/summit_kagura_hall.def",
-					"x" : 360,
-					"y" : 130,
+					"animation" : "summit/town-screen/buildings/summit_kagura_stage.def",
+					"x" : 302,
+					"y" : 158,
 					"z" : 0,
-					"border" : "summit/town-screen/buildings-border/summit_kagura_hall_hl",
-					"area" : "summit/town-screen/buildings-area/summit_kagura_hall"
+					"border" : "summit/town-screen/buildings-border/summit_kagura_stage_hl",
+					"area" : "summit/town-screen/buildings-area/summit_kagura_stage"
 				},
 				"dwellingLvl4" : {
 					"animation" : "summit/town-screen/buildings/summit_tengu_cedar.def",
@@ -215,16 +215,16 @@
 				},
 				"dwellingLvl5" : {
 					"animation" : "summit/town-screen/buildings/summit_inari_shrine.def",
-					"x" : 660,
-					"y" : 102,
+					"x" : 677,
+					"y" : 163,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_inari_shrine_hl",
 					"area" : "summit/town-screen/buildings-area/summit_inari_shrine"
 				},
 				"dwellingLvl6" : {
 					"animation" : "summit/town-screen/buildings/summit_oni_grotto.def",
-					"x" : 690,
-					"y" : 278,
+					"x" : 618,
+					"y" : 255,
 					"z" : 1,
 					"border" : "summit/town-screen/buildings-border/summit_oni_grotto_hl",
 					"area" : "summit/town-screen/buildings-area/summit_oni_grotto"
@@ -239,8 +239,8 @@
 				},
 				"dwellingUpLvl1" : {
 					"animation" : "summit/town-screen/buildings/summit_guardian_torii.def",
-					"x" : 356,
-					"y" : 202,
+					"x" : 348,
+					"y" : 206,
 					"z" : 1,
 					"border" : "summit/town-screen/buildings-border/summit_guardian_torii_hl",
 					"area" : "summit/town-screen/buildings-area/summit_guardian_torii"
@@ -248,31 +248,31 @@
 				"dwellingUpLvl2" : {
 					"animation" : "summit/town-screen/buildings/summit_nekomata_pagoda.def",
 					"x" : 0,
-					"y" : 16,
+					"y" : 0,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_nekomata_pagoda_hl",
 					"area" : "summit/town-screen/buildings-area/summit_nekomata_pagoda"
 				},
 				"dwellingUpLvl3" : {
-					"animation" : "summit/town-screen/buildings/summit_wind_god_shrine.def",
-					"x" : 274,
-					"y" : 80,
+					"animation" : "summit/town-screen/buildings/summit_wind_god_hall.def",
+					"x" : 293,
+					"y" : 142,
 					"z" : 0,
-					"border" : "summit/town-screen/buildings-border/summit_wind_god_shrine_hl",
-					"area" : "summit/town-screen/buildings-area/summit_wind_god_shrine"
+					"border" : "summit/town-screen/buildings-border/summit_wind_god_hall_hl",
+					"area" : "summit/town-screen/buildings-area/summit_wind_god_hall"
 				},
 				"dwellingUpLvl4" : {
 					"animation" : "summit/town-screen/buildings/summit_cliffside_monastery.def",
 					"x" : 144,
 					"y" : 100,
-					"z" : 0,
+					"z" : -1,
 					"border" : "summit/town-screen/buildings-border/summit_cliffside_monastery_hl",
 					"area" : "summit/town-screen/buildings-area/summit_cliffside_monastery"
 				},
 				"dwellingUpLvl5" : {
 					"animation" : "summit/town-screen/buildings/summit_thousand_torii.def",
 					"x" : 618,
-					"y" : 72,
+					"y" : 96,
 					"z" : 0,
 					"border" : "summit/town-screen/buildings-border/summit_thousand_torii_hl",
 					"area" : "summit/town-screen/buildings-area/summit_thousand_torii"

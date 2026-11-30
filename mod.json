@@ -1,16 +1,27 @@
 {
 	"name" : "Summit Town",
-	"description" : "A Japanese folklore \"yokai\" town on a sacred mountain in autumn. Stone lion dogs guard the shrine gates, cat yokai haunt the abandoned temple, shrine maidens throw ofuda talismans, crow tengu swoop from the cedars, fox shamans cast fox-fire, oni wield iron clubs, and the nue rides the black thunderclouds. Heroes: Taisho (might) and Shugenja (magic). Alpha version.",
-	"author" : "Tojurou. HotA Crew (Sorceress sounds, CC BY-SA 4.0)",
+	"description" : "A Japanese folklore \"yokai\" town on a sacred mountain in autumn. Stone lion dogs guard the shrine gates, cat yokai haunt the abandoned temple, shrine maidens throw ofuda talismans, crow tengu swoop from the cedars, fox shamans cast fox-fire, oni wield iron clubs, and the nue rides the black thunderclouds. Heroes: Taisho (might) and Shugenja (magic). Beta version.",
+	"author" : "Tojurou. HotA Crew (Sorceress sounds, CC BY-SA 4.0).",
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.1.0",
+	"version" : "0.2.0",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.7.0"
 	},
 	"changelog" : {
+		"0.2.0" : [
+			"Beta release",
+			"Town screen redrawn: new background; the central shrine is the Town Hall (its pillars rise at City Hall) and the lord's mansion with its walls is the Fort/Citadel/Castle; buildings re-placed and re-cut; calmer scenery colours so the buildings stand out",
+			"Town screen: building outlines and click areas follow the buildings more closely (Fort/Citadel/Castle include the gate and walls)",
+			"Build screen pictures remade; town icons remade and sharper",
+			"Upgraded dwellings (and the upgraded Stone Lantern Row) show their names in yellow",
+			"Kagura Hall(T3 dwelling) no longer costs gems; the 5 gems moved to the Shrine of the Wind God(upg. dwelling)",
+			"Inari Shrine(T5 dwelling) no longer requires the Tengu Cedar(T4 dwelling)",
+			"Lion Dog / Komainu: Stone Golem footsteps instead of the Hell Hound's; quicker idle, hover and walk animations; the Komainu walks like the Lion Dog and is the same size",
+			"New town music (see CREDITS.md)"
+		],
 		"0.1.0" : [
 			"Alpha release",
 			"New town Summit with 14 creatures (T1-T7 and upgrades), the commander Zenko, 18 heroes and 2 hero classes (Taisho, Shugenja)",
@@ -47,8 +58,8 @@
 		"config/summit/classes/shugenja.json"
 	],
 	"heroes" : [
-		"config/summit/heroes/0_ayame.json",
 		"config/summit/heroes/0_0masamura.json",
+		"config/summit/heroes/0_ayame.json",
 		"config/summit/heroes/0_nagahide.json",
 		"config/summit/heroes/0_okuri.json",
 		"config/summit/heroes/0_tane.json",

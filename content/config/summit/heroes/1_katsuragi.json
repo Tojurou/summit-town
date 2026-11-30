@@ -8,7 +8,7 @@
 			"specialty" : {
 				"description" : "Increases the health of all units in the army by 1 and by 4%.",
 				"tooltip" : "Creature Bonus: Health",
-				"name" : "Spider Silk Bindings"
+				"name" : "Silk Bindings"
 			}
 		},
 		"images" : {
