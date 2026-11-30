@@ -144,7 +144,7 @@
 			"attack" : "HHNDATTK.wav",
 			"defend" : "HHNDDFND.wav",
 			"killed" : "HHNDKILL.wav",
-			"move" : "HHNDMOVE.wav",
+			"move" : "SGLMMOVE.wav",
 			"wince" : "HHNDWNCE.wav"
 		}
 	}

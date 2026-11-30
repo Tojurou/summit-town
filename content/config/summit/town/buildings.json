@@ -208,7 +208,7 @@
 				},
 				"horde1Upgr" : {
 					"description" : "The Stone Lantern Row increases the weekly production of Lion Dogs and Komainu by 6.",
-					"name" : "Stone Lantern Row",
+					"name" : "{Stone Lantern Row}",
 					"cost" : {
 						"gold" : 1000
 					},
@@ -353,8 +353,7 @@
 					"cost" : {
 						"gold" : 1500,
 						"wood" : 5,
-						"ore" : 5,
-						"gems" : 5
+						"ore" : 5
 					},
 					"requires" : [
 						"allOf",
@@ -407,9 +406,6 @@
 						"allOf",
 						[
 							"dwellingLvl3"
-						],
-						[
-							"dwellingLvl4"
 						],
 						[
 							"mageGuild1"
@@ -467,7 +463,7 @@
 				},
 				"dwellingUpLvl1" : {
 					"description" : "Guardian Torii allows you to recruit Komainu.",
-					"name" : "Guardian Torii",
+					"name" : "{Guardian Torii}",
 					"cost" : {
 						"gold" : 1000
 					},
@@ -479,7 +475,7 @@
 				},
 				"dwellingUpLvl2" : {
 					"description" : "Nekomata Pagoda allows you to recruit Nekomata.",
-					"name" : "Nekomata Pagoda",
+					"name" : "{Nekomata Pagoda}",
 					"cost" : {
 						"gold" : 1500,
 						"wood" : 5,
@@ -493,11 +489,12 @@
 				},
 				"dwellingUpLvl3" : {
 					"description" : "Shrine of the Wind God allows you to recruit Kaze no Miko.",
-					"name" : "Shrine of the Wind God",
+					"name" : "{Shrine of the Wind God}",
 					"cost" : {
 						"gold" : 2000,
 						"wood" : 5,
-						"ore" : 5
+						"ore" : 5,
+						"gems" : 5
 					},
 					"id" : 39,
 					"requires" : [
@@ -513,7 +510,7 @@
 				},
 				"dwellingUpLvl4" : {
 					"description" : "Cliffside Monastery allows you to recruit Daitengu.",
-					"name" : "Cliffside Monastery",
+					"name" : "{Cliffside Monastery}",
 					"cost" : {
 						"gold" : 3000,
 						"wood" : 10
@@ -526,7 +523,7 @@
 				},
 				"dwellingUpLvl5" : {
 					"description" : "Thousand Torii Path allows you to recruit Tenko.",
-					"name" : "Thousand Torii Path",
+					"name" : "{Thousand Torii Path}",
 					"cost" : {
 						"wood" : 5,
 						"gold" : 3000,
@@ -541,7 +538,7 @@
 				},
 				"dwellingUpLvl6" : {
 					"description" : "Rashomon Gate allows you to recruit Rasetsu.",
-					"name" : "Rashomon Gate",
+					"name" : "{Rashomon Gate}",
 					"cost" : {
 						"gold" : 3000,
 						"ore" : 5,
@@ -556,7 +553,7 @@
 				},
 				"dwellingUpLvl7" : {
 					"description" : "Black Cloud Summit allows you to recruit Black Cloud Nue.",
-					"name" : "Black Cloud Summit",
+					"name" : "{Black Cloud Summit}",
 					"cost" : {
 						"gold" : 20000,
 						"gems" : 10,
