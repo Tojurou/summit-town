@@ -6,7 +6,7 @@
 			"name" : "Riko",
 			"biography" : "Riko is a white fox priestess of the Thousand Torii whose painted face never changes expression; no pilgrim has ever seen her smile, frown or blink in surprise. Her fox-fire burns with a light so pure that it blinds those who stare into it, and she uses it to lead pilgrims and to bewilder enemies alike. She speaks rarely, and only in riddles. The foxes say she once outwitted a god, and that the god has not stopped laughing since.",
 			"specialty" : {
-				"description" : "Casts Blind with effect increased by 10% for every N hero levels, where N is the level of the target creature.",
+				"description" : "Increases the duration of Blind by 1 round for every 4 hero levels.",
 				"tooltip" : "Spell Bonus: Blind",
 				"name" : "Blind"
 			}
@@ -49,11 +49,14 @@
 		],
 		"specialty" : {
 			"bonuses" : {
-				"blind" : {
+				"blindDuration" : {
 					"subtype" : "spell.blind",
-					"type" : "SPECIAL_SPELL_LEV",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 10
+					"type" : "SPELL_DURATION",
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 20,
+						"stepSize" : 4
+					}
 				}
 			}
 		}

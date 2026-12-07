@@ -1,0 +1,27 @@
+{
+	"summit-town:1_hibiki" : {
+		"texts" : {
+			"specialty" : {
+				"name" : "Echo",
+				"tooltip" : "Echo",
+				"description" : "When Hibiki casts a beneficial spell on one of her stacks, its echo also casts the spell on the nearest allied stack, at the same level, for 1 round."
+			}
+		},
+		"images" : {
+			"specialtySmall" : "summit/heroes/hibiki-echo/spec-small.png",
+			"specialtyLarge" : "summit/heroes/hibiki-echo/spec-large.png"
+		},
+		"specialty#override" : {
+			"bonuses" : {
+				"resoundingBlessing" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "summitHibikiEcho",
+					"val" : 1,
+					"addInfo" : {
+						"duration" : 1
+					}
+				}
+			}
+		}
+	}
+}

@@ -5,12 +5,27 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.2.0",
+	"version" : "0.3.0",
 	"modType" : "Town",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.3.0" : [
+			"Updated for VCMI 1.8",
+			"Optional submod \"Echo\" : Hero Hibiki gets a new specialty, Echo: her beneficial spells on one stack also reach the nearest ally at the same level for 1 round",
+			"Optional submod \"Kitsunebi spell\" : new spell Kitsunebi (fire, level 2): fox fires drift around the battlefield and burst on enemies",
+			"Optional submod \"Kitsunebi spell\" : Hero Riko starts with Kitsunebi, and her new specialty Fox's Guidance adds one more fire that drifts 1 more hex",
+			"Hero Masamura: Blood frenzy lasts 2 rounds instead of 5",
+			"Hero Katsuragi: Silk Bindings gives +1 health, plus 1 for every 6 hero levels",
+			"Hero Hayate / Tane: clearer specialty descriptions",
+			"Hero Riko: Blind lasts 1 round longer for every 4 hero levels",
+			"Village Hall: a new small village shrine",
+			"Town screen: lord's mansion (Fort) and Tengu's Seat Cedar (T4) redrawn; buildings moved and outlines fixed; the big red tree on the left removed from the background; leftover background removed",
+			"Shrine Approach (T1): lanterns unlit until the Stone Lantern Row is built",
+			"Town icons remade",
+			"Nue / Black Cloud Nue: smoky look"
+		],
 		"0.2.0" : [
 			"Beta release",
 			"Town screen redrawn: new background; the central shrine is the Town Hall (its pillars rise at City Hall) and the lord's mansion with its walls is the Fort/Citadel/Castle; buildings re-placed and re-cut; calmer scenery colours so the buildings stand out",
