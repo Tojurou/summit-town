@@ -6,7 +6,7 @@
 			"name" : "Hayate",
 			"biography" : "Hayate is the eldest of the Kamaitachi, the whirlwind weasels that ride the mountain gales in threes: one knocks a traveller down, one cuts, and one heals the wound before it bleeds. Long ago he gave up such pranks to lead the Summit's winged warriors, teaching them to strike and vanish on the same gust of wind. Enemies rarely see him coming; they only hear the whistle of the wind and find their banners slashed. Every flying yokai of the mountain moves faster under his command.",
 			"specialty" : {
-				"description" : "Flying creatures in the hero's army get +1 Speed and deal 0.5% more melee damage per hero level.",
+				"description" : "Flying creatures in the hero's army get +1 Speed and deal 1% more melee damage for every 2 hero levels (rounded up).",
 				"tooltip" : "Unique Bonus: Wings of the Gale",
 				"name" : "Wings of the Gale"
 			}

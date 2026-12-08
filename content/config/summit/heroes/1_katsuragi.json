@@ -6,7 +6,7 @@
 			"name" : "Katsuragi",
 			"biography" : "Katsuragi is the eldest Tsuchigumo, the earth spider that has lurked beneath Mt. Katsuragi since before the first shrines were built. Heroes of old buried him under a boulder, yet he simply waited a few centuries and dug his way out. His webs bind wounds as tightly as they bind prey, and soldiers who march with him shrug off blows that would fell ordinary troops. In the long dark beneath the mountain he learned the slow, binding magic of the earth itself, and enemies who face him find their legs tangled in threads they cannot see. He is slow to anger and slower to die.",
 			"specialty" : {
-				"description" : "Increases the health of all units in the army by 1 and by 4%.",
+				"description" : "Increases the health of all units in the army by 1, plus 1 more for every 6 hero levels.",
 				"tooltip" : "Creature Bonus: Health",
 				"name" : "Silk Bindings"
 			}
@@ -49,15 +49,19 @@
 		],
 		"specialty" : {
 			"bonuses" : {
-				"health1" : {
+				"health" : {
 					"type" : "STACK_HEALTH",
 					"val" : 1,
 					"valueType" : "BASE_NUMBER"
 				},
-				"health2" : {
+				"healthGrowth" : {
 					"type" : "STACK_HEALTH",
-					"val" : 4,
-					"valueType" : "PERCENT_TO_BASE"
+					"valueType" : "BASE_NUMBER",
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 20,
+						"stepSize" : 6
+					}
 				}
 			}
 		}

@@ -304,7 +304,7 @@
 					"id" : 22
 				},
 				"grail" : {
-					"description" : "The Mirror of the Mountain God increases weekly unit growth by 50%, provides 5000 gold per day, and increases the Power of the garrison hero by +8 during siege. At the start of a new day, all heroes regain 100% of their mana points.",
+					"description" : "The Mirror of the Mountain God increases weekly unit growth by 50% and provides 5000 gold per day. At the start of each day, all your heroes regain all of their mana points. During a siege, the garrison hero also gains +8 Power.",
 					"name" : "Mirror of the Mountain God",
 					"bonuses" : [
 						{

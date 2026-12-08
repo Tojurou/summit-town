@@ -6,7 +6,7 @@
 			"name" : "Tane",
 			"biography" : "Tane was the daughter of a great warrior house and the wife of a castle lord, but she was never content to wait behind the walls. She raised a company of two hundred musketeers, armed and drilled them herself, and led them into battle in white armor with her own banner. When her husband's army was hard pressed, her volleys broke the enemy charge, and the men who had laughed at her company never laughed again. The yokai of the Summit, who respect anyone who can make that much noise, now let her command their shooters.",
 			"specialty" : {
-				"description" : "Shooting creatures in the hero's army suffer no range penalty and deal 0.5% more ranged damage per hero level.",
+				"description" : "Shooting creatures in the hero's army suffer no range penalty and deal 1% more ranged damage for every 2 hero levels (rounded up).",
 				"tooltip" : "Unique Bonus: Musket Corps",
 				"name" : "Musket Corps"
 			}

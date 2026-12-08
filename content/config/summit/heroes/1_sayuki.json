@@ -48,13 +48,16 @@
 			}
 		],
 		"specialty" : {
-			"bonuses" : {
-				"stoneSkin" : {
-					"addInfo" : 0,
-					"subtype" : "spell.stoneSkin",
-					"type" : "SPECIAL_PECULIAR_ENCHANT"
-				}
-			}
+			"spellFixedAdditive" : "stoneSkin",
+			"spellFixedValues" : [
+				10,
+				10,
+				8,
+				8,
+				6,
+				6,
+				4
+			]
 		}
 	}
 }
