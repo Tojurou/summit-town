@@ -6,7 +6,7 @@
 			"name" : "Sayuki",
 			"biography" : "Sayuki is a yama-onna, a woman of the deep mountains whose pale skin is as cold and hard as the cliffs she lives among. Hunters who meet her on the high ridges speak of eyes that glow like moonlit ice and a voice like wind in a rock crevice. She shares her stony endurance with those she protects, hardening their flesh against blade and arrow. She has no patience for the lowlands and comes down only when the mountain itself is threatened.",
 			"specialty" : {
-				"description" : "Casts Stone Skin with effect increased by 10 for level 1–2 creatures, by 8 for level 3–4 creatures, by 6 for level 5–6 creatures, and by 4 for level 7 creatures.",
+				"description" : "Casts Stone Skin with effect increased by 3 for level 1–2 creatures, by 2 for level 3–4 creatures, and by 1 for level 5–6 creatures.",
 				"tooltip" : "Spell Bonus: Stone Skin",
 				"name" : "Stone Skin"
 			}
@@ -48,16 +48,13 @@
 			}
 		],
 		"specialty" : {
-			"spellFixedAdditive" : "stoneSkin",
-			"spellFixedValues" : [
-				10,
-				10,
-				8,
-				8,
-				6,
-				6,
-				4
-			]
+			"bonuses" : {
+				"stoneSkin" : {
+					"addInfo" : 0,
+					"subtype" : "spell.stoneSkin",
+					"type" : "SPECIAL_PECULIAR_ENCHANT"
+				}
+			}
 		}
 	}
 }

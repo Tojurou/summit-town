@@ -34,8 +34,7 @@
 				"val" : 20
 			},
 			"devour" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
-				"subtype" : "lifeDrain",
+				"type" : "LIFE_DRAIN",
 				"val" : 25
 			}
 		},
