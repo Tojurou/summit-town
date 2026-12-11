@@ -5,12 +5,18 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.2.1",
+	"version" : "0.2.2",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.7.0"
 	},
 	"changelog" : {
+		"0.2.2" : [
+			"Hero Katsuragi: Silk Bindings also gives melee attacks a 30% chance to bind the target",
+			"Rasetsu: life drain raised from 25% to 40%",
+			"Nue / Black Cloud Nue: damage 30-50 instead of a fixed 40",
+			"Black Cloud Nue: Thunderbolt chance raised from 20% to 40%"
+		],
 		"0.2.1" : [
 			"Hero Masamura: Blood frenzy lasts 2 rounds instead of 5",
 			"Hero Katsuragi: Silk Bindings gives +1 health, plus 1 for every 6 hero levels",
