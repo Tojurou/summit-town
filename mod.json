@@ -5,12 +5,18 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.2.2",
+	"version" : "0.2.3",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.7.0"
 	},
 	"changelog" : {
+		"0.2.3" : [
+			"Hero Ayame: new specialty Unopened Gate: defensive bonuses for Lion Dogs and Komainu, and mind spell immunity for the army",
+			"Upgraded T4 and T5 dwellings cost less wood",
+			"Yamabushi Lodge teaches Earth Magic instead of Air Magic",
+			"Small hero portraits framed like the Core heroes"
+		],
 		"0.2.2" : [
 			"Hero Katsuragi: Silk Bindings also gives melee attacks a 30% chance to bind the target",
 			"Rasetsu: life drain raised from 25% to 40%",
