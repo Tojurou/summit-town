@@ -5,12 +5,15 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.2.3",
+	"version" : "0.2.4",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.7.0"
 	},
 	"changelog" : {
+		"0.2.4" : [
+			"Japanese translation"
+		],
 		"0.2.3" : [
 			"Hero Ayame: new specialty Unopened Gate: defensive bonuses for Lion Dogs and Komainu, and mind spell immunity for the army",
 			"Upgraded T4 and T5 dwellings cost less wood",
@@ -105,5 +108,12 @@
 	],
 	"spells" : [
 		"config/summit/spells/moat.json"
-	]
+	],
+	"japanese" : {
+		"name" : "霊峰",
+		"description" : "秋の霊峰を舞台にした、日本の妖怪の街。石の獅子が社の門を守り、化け猫が廃寺に棲み、巫女が護符を投げ、烏天狗が杉の森から舞い降り、白狐が狐火を放ち、鬼が金棒を振るい、鵺が黒雲に乗って現れる。英雄は大将（力）と修験者（魔法）。VCMI 1.8 では、追加のサブ Mod 2 つで狐火の呪文と Lua の英雄特技が加わる。ベータ版。",
+		"translations" : [
+			"config/summit/translations/japanese.json"
+		]
+	}
 }
