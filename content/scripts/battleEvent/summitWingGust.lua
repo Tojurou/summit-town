@@ -2,12 +2,12 @@ local Base = require("core:battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 
-local MARK = "SUMMIT_MOUNTAIN_GALE"
-local TAG = "summitMountainGale"
-local FROM = "summitMountainGaleFrom"
+local MARK = "SUMMIT_WING_GUST"
+local TAG = "summitWingGust"
+local FROM = "summitWingGustFrom"
 local WIDTH = 17
 local SLOT = 256
-local LOG = "summit-town.battleLog.mountainGale"
+local LOG = "summit-town.battleLog.wingGust"
 local DIRECTIONS = 6
 local ANIMATION_RIGHT = "summit/effects/mountainGale_r"
 local ANIMATION_LEFT = "summit/effects/mountainGale_l"

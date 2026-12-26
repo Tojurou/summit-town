@@ -5,12 +5,20 @@
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.4.1",
+	"version" : "0.5.0",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.5.0" : [
+			"New Siege screen: Summit's own castle on an autumn dusk background",
+			"Arrow towers: Fox Shamans shoot instead of Shrine Maidens",
+			"New spells in the Summit Mage Guild: Mountain Gale (Air, level 3), Tsuchigumo (Earth, level 3), Spirit Away (Water, level 4)",
+			"New icons for Tatarime, Kettle Bomb and Wing Gust; Riko's specialty icon (Kitsunebi submod) on a parchment oval",
+			"Karasu Tengu / Daitengu: the ability Mountain Gale is renamed Wing Gust",
+			"Puzzle map: artwork touched up"
+		],
 		"0.4.1" : [
 			"Town screen: Village Hall mirrored"
 		],
@@ -131,7 +139,10 @@
 	],
 	"spells" : [
 		"config/summit/spells/moat.json",
-		"config/summit/spells/kettleBomb.json"
+		"config/summit/spells/kettleBomb.json",
+		"config/summit/spells/mountainGale.json",
+		"config/summit/spells/tsuchigumo.json",
+		"config/summit/spells/spiritAway.json"
 	],
 	"bonuses" : [
 		"config/summit/bonuses.json"

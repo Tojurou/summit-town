@@ -2,7 +2,7 @@
 	"summitMoatTrigger" : {
 		"targetType" : "CREATURE",
 		"type" : "ability",
-		"name" : "Sunken Stakes",
+		"name" : "Mountain Moat",
 		"school" : {},
 		"level" : 0,
 		"power" : 0,
