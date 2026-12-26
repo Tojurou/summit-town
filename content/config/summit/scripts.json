@@ -10,12 +10,12 @@
 			"additionalProperties" : false
 		}
 	},
-	"summitMountainGale" : {
+	"summitWingGust" : {
 		"implements" : "battleEvent",
-		"script" : "battleEvent/summitMountainGale",
+		"script" : "battleEvent/summitWingGust",
 		"patches" : [],
 		"priority" : 50,
-		"description" : "{Mountain Gale}\n${val}% chance to blow the melee target 1 hex away; no retaliation. Not 2-hex or level 7.",
+		"description" : "{Wing Gust}\n${val}% chance to blow the melee target 1 hex away; no retaliation. Not 2-hex or level 7.",
 		"schema" : {
 			"properties" : {},
 			"additionalProperties" : false
@@ -29,6 +29,58 @@
 		"description" : "{Kettle Bomb}\nThe bolt explodes: units next to the target, allies included, take 50% of the damage.",
 		"schema" : {
 			"properties" : {},
+			"additionalProperties" : false
+		}
+	},
+	"summitMountainGale" : {
+		"implements" : "spellEffect",
+		"script" : "spells/summitMountainGale",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"indirect" : {},
+				"optional" : {},
+				"ignoreImmunity" : {
+					"type" : "boolean"
+				},
+				"columnLength" : {
+					"type" : "number",
+					"description" : "hexes in the vertical column, centred on the chosen hex"
+				},
+				"pushDistance" : {
+					"type" : "number",
+					"description" : "most hexes a unit is blown away from the caster"
+				}
+			},
+			"additionalProperties" : false
+		}
+	},
+	"summitTsuchigumoWebs" : {
+		"implements" : "spellEffect",
+		"script" : "spells/summitTsuchigumoWebs",
+		"patches" : [],
+		"schema" : {
+			"properties" : {
+				"type" : {},
+				"indirect" : {},
+				"optional" : {},
+				"animation" : {
+					"type" : "string"
+				},
+				"appearAnimation" : {
+					"type" : "string"
+				},
+				"appearSound" : {
+					"type" : "string"
+				},
+				"maxTurns" : {
+					"type" : "number"
+				},
+				"bindAnimation" : {
+					"type" : "string"
+				}
+			},
 			"additionalProperties" : false
 		}
 	},

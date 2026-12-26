@@ -1,0 +1,116 @@
+{
+	"summitSpiritAway" : {
+		"targetType" : "CREATURE",
+		"type" : "combat",
+		"name" : "Spirit Away",
+		"school" : {
+			"air" : false,
+			"earth" : false,
+			"fire" : false,
+			"water" : true
+		},
+		"level" : 4,
+		"power" : 0,
+		"defaultGainChance" : 1,
+		"gainChance" : {
+			"summit-town:summit" : 80
+		},
+		"animation" : {
+			"affect" : [
+				"C06SPW",
+				{
+					"effectName" : "summitSpiritAway"
+				}
+			]
+		},
+		"sounds" : {
+			"cast" : "TELPTOUT"
+		},
+		"graphics" : {
+			"iconBook" : "summit/spells/spiritAway_book",
+			"iconScroll" : "summit/spells/spiritAway_scroll",
+			"iconScenarioBonus" : "summit/spells/spiritAway_bonus",
+			"iconEffect" : "summit/spells/spiritAway_effect",
+			"iconImmune" : "summit/spells/spiritAway_immune"
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"power" : 0,
+				"cost" : 20,
+				"description" : "",
+				"targetModifier" : {
+					"smart" : false
+				},
+				"battleEffects" : {
+					"spiritedAway" : {
+						"type" : "core:timed",
+						"cumulative" : false,
+						"bonus" : {
+							"hidden" : {
+								"val" : 0,
+								"type" : "NOT_ACTIVE",
+								"duration" : "N_TURNS",
+								"turns" : 2
+							},
+							"untouchable" : {
+								"val" : 0,
+								"type" : "INVINCIBLE",
+								"duration" : "N_TURNS",
+								"turns" : 2
+							}
+						}
+					}
+				}
+			},
+			"none" : {
+				"cost" : 20,
+				"description" : "{Spirit Away}\n\nThe mountain gods spirit away one unit, friend or foe, for 2 rounds: it cannot act, cannot be attacked and is not affected by harmful spells. Then it returns where it was."
+			},
+			"basic" : {
+				"cost" : 20,
+				"description" : "{Basic Spirit Away}\n\nThe mountain gods spirit away one unit, friend or foe, for 2 rounds: it cannot act, cannot be attacked and is not affected by harmful spells. Then it returns where it was."
+			},
+			"advanced" : {
+				"cost" : 16,
+				"description" : "{Advanced Spirit Away}\n\nThe mountain gods spirit away one unit, friend or foe, for 3 rounds: it cannot act, cannot be attacked and is not affected by harmful spells. Then it returns where it was.",
+				"battleEffects" : {
+					"spiritedAway" : {
+						"bonus" : {
+							"hidden" : {
+								"turns" : 3
+							},
+							"untouchable" : {
+								"turns" : 3
+							}
+						}
+					}
+				}
+			},
+			"expert" : {
+				"cost" : 16,
+				"description" : "{Expert Spirit Away}\n\nThe mountain gods spirit away one unit, friend or foe, for 3 rounds: it cannot act, cannot be attacked and is not affected by harmful spells. Then it returns where it was.",
+				"battleEffects" : {
+					"spiritedAway" : {
+						"bonus" : {
+							"hidden" : {
+								"turns" : 3
+							},
+							"untouchable" : {
+								"turns" : 3
+							}
+						}
+					}
+				}
+			}
+		},
+		"flags" : {
+			"indifferent" : true
+		},
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.SIEGE_WEAPON" : "absolute"
+			}
+		}
+	}
+}
