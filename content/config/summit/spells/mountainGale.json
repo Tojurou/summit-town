@@ -1,0 +1,83 @@
+{
+	"summitMountainGale" : {
+		"targetType" : "LOCATION",
+		"type" : "combat",
+		"name" : "Mountain Gale",
+		"school" : {
+			"air" : true,
+			"earth" : false,
+			"fire" : false,
+			"water" : false
+		},
+		"level" : 3,
+		"power" : 10,
+		"defaultGainChance" : 1,
+		"gainChance" : {
+			"summit-town:summit" : 80
+		},
+		"sounds" : {
+			"cast" : ""
+		},
+		"graphics" : {
+			"iconBook" : "summit/spells/mountainGale_book",
+			"iconScroll" : "summit/spells/mountainGale_scroll",
+			"iconScenarioBonus" : "summit/spells/mountainGale_bonus",
+			"iconEffect" : "summit/spells/mountainGale_effect",
+			"iconImmune" : "summit/spells/mountainGale_immune"
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"power" : 10,
+				"cost" : 12,
+				"description" : "",
+				"targetModifier" : {
+					"smart" : false
+				},
+				"battleEffects" : {
+					"gale" : {
+						"type" : "summitMountainGale",
+						"columnLength" : 3,
+						"pushDistance" : 2
+					}
+				}
+			},
+			"none" : {
+				"power" : 10,
+				"cost" : 12,
+				"description" : "{Mountain Gale}\n\nA gale sweeps down a column of 3 hexes. Every unit in it, allies too, takes (Power x 10 + 10) damage and is blown up to 2 hexes away from the caster, as far as it can go. War machines and units that cannot move are not blown away."
+			},
+			"basic" : {
+				"power" : 10,
+				"cost" : 12,
+				"description" : "{Basic Mountain Gale}\n\nA gale sweeps down a column of 3 hexes. Every unit in it, allies too, takes (Power x 10 + 10) damage and is blown up to 2 hexes away from the caster, as far as it can go. War machines and units that cannot move are not blown away."
+			},
+			"advanced" : {
+				"power" : 20,
+				"cost" : 10,
+				"description" : "{Advanced Mountain Gale}\n\nA gale sweeps down a column of 5 hexes. Every unit in it, allies too, takes (Power x 10 + 20) damage and is blown up to 2 hexes away from the caster, as far as it can go. War machines and units that cannot move are not blown away.",
+				"battleEffects" : {
+					"gale" : {
+						"columnLength" : 5
+					}
+				}
+			},
+			"expert" : {
+				"power" : 40,
+				"cost" : 10,
+				"description" : "{Expert Mountain Gale}\n\nA gale sweeps down a column of 7 hexes. Every unit in it, allies too, takes (Power x 10 + 40) damage and is blown up to 3 hexes away from the caster, as far as it can go. War machines and units that cannot move are not blown away.",
+				"battleEffects" : {
+					"gale" : {
+						"columnLength" : 7,
+						"pushDistance" : 3
+					}
+				}
+			}
+		},
+		"flags" : {
+			"damage" : true,
+			"negative" : true
+		},
+		"targetCondition" : {}
+	}
+}

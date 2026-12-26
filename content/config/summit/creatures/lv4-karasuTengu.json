@@ -43,11 +43,11 @@
 			"strikeAndReturn" : {
 				"type" : "RETURN_AFTER_STRIKE"
 			},
-			"mountainGale" : {
+			"wingGust" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "summitMountainGale",
+				"subtype" : "summitWingGust",
 				"val" : 20,
-				"icon" : "summit/abilities/mountainGale.png"
+				"icon" : "summit/abilities/wingGust.png"
 			}
 		},
 		"graphics" : {

@@ -1,0 +1,88 @@
+{
+	"summitTsuchigumo" : {
+		"targetType" : "CREATURE",
+		"type" : "combat",
+		"name" : "Tsuchigumo",
+		"school" : {
+			"air" : false,
+			"earth" : true,
+			"fire" : false,
+			"water" : false
+		},
+		"level" : 3,
+		"power" : 0,
+		"defaultGainChance" : 1,
+		"gainChance" : {
+			"summit-town:summit" : 80
+		},
+		"animation" : {
+			"affect" : [
+				{
+					"defName" : "summit/spells/tsuchigumo_bind",
+					"verticalPosition" : "bottom"
+				}
+			]
+		},
+		"sounds" : {
+			"cast" : "BIND"
+		},
+		"graphics" : {
+			"iconBook" : "summit/spells/tsuchigumo_book",
+			"iconScroll" : "summit/spells/tsuchigumo_scroll",
+			"iconScenarioBonus" : "summit/spells/tsuchigumo_bonus",
+			"iconEffect" : "summit/spells/tsuchigumo_effect",
+			"iconImmune" : "summit/spells/tsuchigumo_immune"
+		},
+		"levels" : {
+			"base" : {
+				"range" : "0",
+				"power" : 0,
+				"cost" : 12,
+				"description" : "",
+				"targetModifier" : {
+					"smart" : true
+				},
+				"battleEffects" : {
+					"webs" : {
+						"type" : "summitTsuchigumoWebs",
+						"animation" : "summit/spells/tsuchigumo_web",
+						"appearAnimation" : "summit/spells/tsuchigumo_web_appear",
+						"appearSound" : "",
+						"maxTurns" : 3,
+						"bindAnimation" : "summit/spells/tsuchigumo_bind"
+					}
+				}
+			},
+			"none" : {
+				"cost" : 12,
+				"description" : "{Tsuchigumo}\n\nBinds the target unit with earth-spider silk: it cannot move for as many rounds as the caster's Power, up to 3. Webs are spun on the free hexes around it for as long, and a unit that steps into a web stops there."
+			},
+			"basic" : {
+				"cost" : 12,
+				"description" : "{Basic Tsuchigumo}\n\nBinds the target unit with earth-spider silk: it cannot move for as many rounds as the caster's Power, up to 3. Webs are spun on the free hexes around it for as long, and a unit that steps into a web stops there."
+			},
+			"advanced" : {
+				"cost" : 10,
+				"description" : "{Advanced Tsuchigumo}\n\nBinds the target unit with earth-spider silk: it cannot move for as many rounds as the caster's Power, up to 4. Webs are spun on the free hexes around it for as long, and a unit that steps into a web stops there.",
+				"battleEffects" : {
+					"webs" : {
+						"maxTurns" : 4
+					}
+				}
+			},
+			"expert" : {
+				"cost" : 10,
+				"description" : "{Expert Tsuchigumo}\n\nBinds the target unit with earth-spider silk: it cannot move for as many rounds as the caster's Power, up to 4. Webs are spun on the free hexes around it for as long, and a unit that steps into a web stops there.",
+				"battleEffects" : {
+					"webs" : {
+						"maxTurns" : 4
+					}
+				}
+			}
+		},
+		"flags" : {
+			"negative" : true
+		},
+		"targetCondition" : {}
+	}
+}
