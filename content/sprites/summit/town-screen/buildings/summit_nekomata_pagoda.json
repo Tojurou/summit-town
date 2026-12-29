@@ -1,9 +1,165 @@
 {
-	"basepath" : "summit/town-screen/buildings/",
+	"basepath" : "summit/town-screen/buildings/summit_nekomata_pagoda/",
 	"images" : [
 		{
+			"group" : 0,
 			"frame" : 0,
-			"file" : "summit_nekomata_pagoda"
+			"file" : "summit_nekomata_pagoda_00"
+		},
+		{
+			"group" : 0,
+			"frame" : 1,
+			"file" : "summit_nekomata_pagoda_01"
+		},
+		{
+			"group" : 0,
+			"frame" : 2,
+			"file" : "summit_nekomata_pagoda_02"
+		},
+		{
+			"group" : 0,
+			"frame" : 3,
+			"file" : "summit_nekomata_pagoda_03"
+		},
+		{
+			"group" : 0,
+			"frame" : 4,
+			"file" : "summit_nekomata_pagoda_04"
+		},
+		{
+			"group" : 0,
+			"frame" : 5,
+			"file" : "summit_nekomata_pagoda_05"
+		},
+		{
+			"group" : 0,
+			"frame" : 6,
+			"file" : "summit_nekomata_pagoda_06"
+		},
+		{
+			"group" : 0,
+			"frame" : 7,
+			"file" : "summit_nekomata_pagoda_07"
+		},
+		{
+			"group" : 0,
+			"frame" : 8,
+			"file" : "summit_nekomata_pagoda_08"
+		},
+		{
+			"group" : 0,
+			"frame" : 9,
+			"file" : "summit_nekomata_pagoda_09"
+		},
+		{
+			"group" : 0,
+			"frame" : 10,
+			"file" : "summit_nekomata_pagoda_10"
+		},
+		{
+			"group" : 0,
+			"frame" : 11,
+			"file" : "summit_nekomata_pagoda_11"
+		},
+		{
+			"group" : 0,
+			"frame" : 12,
+			"file" : "summit_nekomata_pagoda_12"
+		},
+		{
+			"group" : 0,
+			"frame" : 13,
+			"file" : "summit_nekomata_pagoda_13"
+		},
+		{
+			"group" : 0,
+			"frame" : 14,
+			"file" : "summit_nekomata_pagoda_14"
+		},
+		{
+			"group" : 0,
+			"frame" : 15,
+			"file" : "summit_nekomata_pagoda_15"
+		},
+		{
+			"group" : 0,
+			"frame" : 16,
+			"file" : "summit_nekomata_pagoda_16"
+		},
+		{
+			"group" : 0,
+			"frame" : 17,
+			"file" : "summit_nekomata_pagoda_17"
+		},
+		{
+			"group" : 0,
+			"frame" : 18,
+			"file" : "summit_nekomata_pagoda_18"
+		},
+		{
+			"group" : 0,
+			"frame" : 19,
+			"file" : "summit_nekomata_pagoda_19"
+		},
+		{
+			"group" : 0,
+			"frame" : 20,
+			"file" : "summit_nekomata_pagoda_20"
+		},
+		{
+			"group" : 0,
+			"frame" : 21,
+			"file" : "summit_nekomata_pagoda_21"
+		},
+		{
+			"group" : 0,
+			"frame" : 22,
+			"file" : "summit_nekomata_pagoda_22"
+		},
+		{
+			"group" : 0,
+			"frame" : 23,
+			"file" : "summit_nekomata_pagoda_23"
+		},
+		{
+			"group" : 0,
+			"frame" : 24,
+			"file" : "summit_nekomata_pagoda_24"
+		},
+		{
+			"group" : 0,
+			"frame" : 25,
+			"file" : "summit_nekomata_pagoda_25"
+		},
+		{
+			"group" : 0,
+			"frame" : 26,
+			"file" : "summit_nekomata_pagoda_26"
+		},
+		{
+			"group" : 0,
+			"frame" : 27,
+			"file" : "summit_nekomata_pagoda_27"
+		},
+		{
+			"group" : 0,
+			"frame" : 28,
+			"file" : "summit_nekomata_pagoda_28"
+		},
+		{
+			"group" : 0,
+			"frame" : 29,
+			"file" : "summit_nekomata_pagoda_29"
+		},
+		{
+			"group" : 0,
+			"frame" : 30,
+			"file" : "summit_nekomata_pagoda_30"
+		},
+		{
+			"group" : 0,
+			"frame" : 31,
+			"file" : "summit_nekomata_pagoda_31"
 		}
 	]
 }

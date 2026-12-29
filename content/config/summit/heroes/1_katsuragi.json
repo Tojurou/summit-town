@@ -65,7 +65,7 @@
 				},
 				"silkBind" : {
 					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "spell.bind",
+					"subtype" : "spell.summitSilkBind",
 					"val" : 30,
 					"addInfo" : [
 						0,
