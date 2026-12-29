@@ -1,9 +1,165 @@
 {
-	"basepath" : "summit/town-screen/buildings/",
+	"basepath" : "summit/town-screen/buildings/summit_black_cloud_summit/",
 	"images" : [
 		{
+			"group" : 0,
 			"frame" : 0,
-			"file" : "summit_black_cloud_summit"
+			"file" : "summit_black_cloud_summit_00"
+		},
+		{
+			"group" : 0,
+			"frame" : 1,
+			"file" : "summit_black_cloud_summit_01"
+		},
+		{
+			"group" : 0,
+			"frame" : 2,
+			"file" : "summit_black_cloud_summit_02"
+		},
+		{
+			"group" : 0,
+			"frame" : 3,
+			"file" : "summit_black_cloud_summit_03"
+		},
+		{
+			"group" : 0,
+			"frame" : 4,
+			"file" : "summit_black_cloud_summit_04"
+		},
+		{
+			"group" : 0,
+			"frame" : 5,
+			"file" : "summit_black_cloud_summit_05"
+		},
+		{
+			"group" : 0,
+			"frame" : 6,
+			"file" : "summit_black_cloud_summit_06"
+		},
+		{
+			"group" : 0,
+			"frame" : 7,
+			"file" : "summit_black_cloud_summit_07"
+		},
+		{
+			"group" : 0,
+			"frame" : 8,
+			"file" : "summit_black_cloud_summit_08"
+		},
+		{
+			"group" : 0,
+			"frame" : 9,
+			"file" : "summit_black_cloud_summit_09"
+		},
+		{
+			"group" : 0,
+			"frame" : 10,
+			"file" : "summit_black_cloud_summit_10"
+		},
+		{
+			"group" : 0,
+			"frame" : 11,
+			"file" : "summit_black_cloud_summit_11"
+		},
+		{
+			"group" : 0,
+			"frame" : 12,
+			"file" : "summit_black_cloud_summit_12"
+		},
+		{
+			"group" : 0,
+			"frame" : 13,
+			"file" : "summit_black_cloud_summit_13"
+		},
+		{
+			"group" : 0,
+			"frame" : 14,
+			"file" : "summit_black_cloud_summit_14"
+		},
+		{
+			"group" : 0,
+			"frame" : 15,
+			"file" : "summit_black_cloud_summit_15"
+		},
+		{
+			"group" : 0,
+			"frame" : 16,
+			"file" : "summit_black_cloud_summit_16"
+		},
+		{
+			"group" : 0,
+			"frame" : 17,
+			"file" : "summit_black_cloud_summit_17"
+		},
+		{
+			"group" : 0,
+			"frame" : 18,
+			"file" : "summit_black_cloud_summit_18"
+		},
+		{
+			"group" : 0,
+			"frame" : 19,
+			"file" : "summit_black_cloud_summit_19"
+		},
+		{
+			"group" : 0,
+			"frame" : 20,
+			"file" : "summit_black_cloud_summit_20"
+		},
+		{
+			"group" : 0,
+			"frame" : 21,
+			"file" : "summit_black_cloud_summit_21"
+		},
+		{
+			"group" : 0,
+			"frame" : 22,
+			"file" : "summit_black_cloud_summit_22"
+		},
+		{
+			"group" : 0,
+			"frame" : 23,
+			"file" : "summit_black_cloud_summit_23"
+		},
+		{
+			"group" : 0,
+			"frame" : 24,
+			"file" : "summit_black_cloud_summit_24"
+		},
+		{
+			"group" : 0,
+			"frame" : 25,
+			"file" : "summit_black_cloud_summit_25"
+		},
+		{
+			"group" : 0,
+			"frame" : 26,
+			"file" : "summit_black_cloud_summit_26"
+		},
+		{
+			"group" : 0,
+			"frame" : 27,
+			"file" : "summit_black_cloud_summit_27"
+		},
+		{
+			"group" : 0,
+			"frame" : 28,
+			"file" : "summit_black_cloud_summit_28"
+		},
+		{
+			"group" : 0,
+			"frame" : 29,
+			"file" : "summit_black_cloud_summit_29"
+		},
+		{
+			"group" : 0,
+			"frame" : 30,
+			"file" : "summit_black_cloud_summit_30"
+		},
+		{
+			"group" : 0,
+			"frame" : 31,
+			"file" : "summit_black_cloud_summit_31"
 		}
 	]
 }

@@ -147,6 +147,7 @@
 	"spell.summit-town.summitMountainGale.description.advanced" : "{「山颪」熟練者レベル}\n\n山から吹き下ろす風が縦一列5マスを吹き抜ける。列の中の部隊（味方も含む）は（魔力×10＋20）ポイントのダメージを受け、唱えた側から遠ざかる向きに最大2マス、行ける所まで吹き飛ばされる。ウォーマシンと動けない部隊は飛ばされない。",
 	"spell.summit-town.summitMountainGale.description.expert" : "{「山颪」達人レベル}\n\n山から吹き下ろす風が縦一列7マスを吹き抜ける。列の中の部隊（味方も含む）は（魔力×10＋40）ポイントのダメージを受け、唱えた側から遠ざかる向きに最大3マス、行ける所まで吹き飛ばされる。ウォーマシンと動けない部隊は飛ばされない。",
 	"spell.summit-town.summitTsuchigumo.name" : "土蜘蛛",
+	"spell.summit-town.summitSilkBind.name" : "糸の縛め",
 	"spell.summit-town.summitTsuchigumo.description.none" : "{「土蜘蛛」}\n\n土蜘蛛の糸で目標の部隊を縛り、唱えた英雄の魔力と同じラウンド数（最大 3 ラウンド）の間動けなくする。同じ間、まわりの空いたマスに糸を張り、糸に入った部隊はそこで止まる。",
 	"spell.summit-town.summitTsuchigumo.description.basic" : "{「土蜘蛛」修得者レベル}\n\n土蜘蛛の糸で目標の部隊を縛り、唱えた英雄の魔力と同じラウンド数（最大 3 ラウンド）の間動けなくする。同じ間、まわりの空いたマスに糸を張り、糸に入った部隊はそこで止まる。",
 	"spell.summit-town.summitTsuchigumo.description.advanced" : "{「土蜘蛛」熟練者レベル}\n\n土蜘蛛の糸で目標の部隊を縛り、唱えた英雄の魔力と同じラウンド数（最大 4 ラウンド）の間動けなくする。同じ間、まわりの空いたマスに糸を張り、糸に入った部隊はそこで止まる。",
