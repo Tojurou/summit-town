@@ -12,3 +12,10 @@
 ## Sounds
 
 - Sorceress sounds by the HotA Crew (CC BY-SA 4.0)
+
+## Town screen
+
+- By Kongsuni (CC BY-SA 4.0)
+  - Black Cloud Summit animation
+  - Waterfall of Trials animation
+  - Mage Guild

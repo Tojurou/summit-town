@@ -1,16 +1,23 @@
 {
 	"name" : "Summit Town",
-	"description" : "A Japanese folklore \"yokai\" town on a sacred mountain in autumn. Stone lion dogs guard the shrine gates, cat yokai haunt the abandoned temple, shrine maidens throw ofuda talismans, crow tengu swoop from the cedars, fox shamans cast fox-fire, oni wield iron clubs, and the nue rides the black thunderclouds. Heroes: Taisho (might) and Shugenja (magic). Beta version.",
-	"author" : "Tojurou. HotA Crew (Sorceress sounds, CC BY-SA 4.0).",
+	"description" : "A Yokai town (from Japanese folklore) on a sacred mountain in autumn. Stone lion dogs guard the shrine gates, cat yokai haunt the abandoned temple, shrine maidens throw ofuda talismans, crow tengu swoop from the cedars, fox shamans cast fox-fire, oni wield iron clubs, and the nue rides the black thunderclouds. Heroes: Taisho (might) and Shugenja (magic). Beta version.",
+	"author" : "Tojurou. Kongsuni (some town screen art, CC BY-SA 4.0). HotA Crew (Sorceress sounds, CC BY-SA 4.0).",
 	"contact" : "discord: pepanoga",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
-	"version" : "0.5.0",
+	"version" : "0.5.1",
 	"modType" : "Town",
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
 	"changelog" : {
+		"0.5.1" : [
+			"Siege screen touched up: the top arrow tower no longer stands on walkable hexes, and banners hide the archers' tails",
+			"Town screen: Black Cloud Summit, Waterfall of Trials, Nekomata Pagoda, Abandoned Temple and Marketplace are animated (Black Cloud Summit and Waterfall of Trials by Kongsuni)",
+			"Town screen: the Mage Guild has its own picture for each level (by Kongsuni)",
+			"Taisho and Shugenja heroes are 8% larger on the battlefield",
+			"Katsuragi's specialty Silk Bindings uses the Tsuchigumo binding animation"
+		],
 		"0.5.0" : [
 			"New Siege screen: Summit's own castle on an autumn dusk background",
 			"Arrow towers: Fox Shamans shoot instead of Shrine Maidens",
@@ -142,7 +149,8 @@
 		"config/summit/spells/kettleBomb.json",
 		"config/summit/spells/mountainGale.json",
 		"config/summit/spells/tsuchigumo.json",
-		"config/summit/spells/spiritAway.json"
+		"config/summit/spells/spiritAway.json",
+		"config/summit/spells/silkBind.json"
 	],
 	"bonuses" : [
 		"config/summit/bonuses.json"

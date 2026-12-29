@@ -3,44 +3,44 @@
 		"town" : {
 			"structures" : {
 				"mageGuild1" : {
-					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
+					"animation" : "summit/town-screen/buildings/summit_mage_guild_1.def",
 					"x" : 541,
 					"y" : 67,
 					"z" : 0,
-					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
-					"area" : "summit/town-screen/buildings-area/summit_tahoto"
+					"border" : "summit/town-screen/buildings-border/summit_mage_guild_1_hl",
+					"area" : "summit/town-screen/buildings-area/summit_mage_guild_1"
 				},
 				"mageGuild2" : {
-					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
+					"animation" : "summit/town-screen/buildings/summit_mage_guild_2.def",
 					"x" : 541,
 					"y" : 67,
 					"z" : 0,
-					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
-					"area" : "summit/town-screen/buildings-area/summit_tahoto"
+					"border" : "summit/town-screen/buildings-border/summit_mage_guild_2_hl",
+					"area" : "summit/town-screen/buildings-area/summit_mage_guild_2"
 				},
 				"mageGuild3" : {
-					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
+					"animation" : "summit/town-screen/buildings/summit_mage_guild_3.def",
 					"x" : 541,
 					"y" : 67,
 					"z" : 0,
-					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
-					"area" : "summit/town-screen/buildings-area/summit_tahoto"
+					"border" : "summit/town-screen/buildings-border/summit_mage_guild_3_hl",
+					"area" : "summit/town-screen/buildings-area/summit_mage_guild_3"
 				},
 				"mageGuild4" : {
-					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
+					"animation" : "summit/town-screen/buildings/summit_mage_guild_4.def",
 					"x" : 541,
 					"y" : 67,
 					"z" : 0,
-					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
-					"area" : "summit/town-screen/buildings-area/summit_tahoto"
+					"border" : "summit/town-screen/buildings-border/summit_mage_guild_4_hl",
+					"area" : "summit/town-screen/buildings-area/summit_mage_guild_4"
 				},
 				"mageGuild5" : {
-					"animation" : "summit/town-screen/buildings/summit_tahoto.def",
+					"animation" : "summit/town-screen/buildings/summit_mage_guild_5.def",
 					"x" : 541,
 					"y" : 67,
 					"z" : 0,
-					"border" : "summit/town-screen/buildings-border/summit_tahoto_hl",
-					"area" : "summit/town-screen/buildings-area/summit_tahoto"
+					"border" : "summit/town-screen/buildings-border/summit_mage_guild_5_hl",
+					"area" : "summit/town-screen/buildings-area/summit_mage_guild_5"
 				},
 				"tavern" : {
 					"animation" : "summit/town-screen/buildings/summit_teahouse.def",
